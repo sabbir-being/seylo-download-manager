@@ -34,9 +34,7 @@
 
 **Needs:** Windows 10 or 11, 64-bit.
 
-## Videos in HD and MP3
-
-Sites send HD video and its sound separately. SDM joins them with **ffmpeg**. If ffmpeg is on your PC, SDM finds it by itself; you can also point to it in **Settings > Video sites**. Without ffmpeg you still get the qualities that come with sound already (usually up to 360p on the biggest video site) and audio as M4A.
+Everything SDM needs comes in the installer, including the tools for HD video and MP3, so it works straight away. SDM also starts with Windows and waits in the tray, so the browser can always hand downloads to it (you can turn this off in Settings).
 
 ## Updating
 
@@ -56,5 +54,6 @@ Get-FileHash .\SDM-Setup.exe -Algorithm SHA256
 - Protected streaming services (paid movie and music services with copy protection) are not supported.
 - Download only what you have the right to. Many sites' terms limit downloading.
 - SDM is not affiliated with any of the sites or browsers mentioned.
+- SDM includes FFmpeg (LGPL) and yt-dlp (Unlicense). Licences and source links are in `THIRD-PARTY-NOTICES.txt` in SDM's install folder.
 
 Made by [Seylo](https://seylo.chat).
