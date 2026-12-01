@@ -1,0 +1,60 @@
+<p align="center">
+  <img src="logo.svg" width="96" height="96" alt="SDM logo">
+</p>
+
+<h1 align="center">SDM, Seylo Download Manager</h1>
+
+<p align="center">
+  Fast, resumable downloads for Windows, with a browser extension that sends your downloads and videos straight to SDM.
+</p>
+
+<p align="center">
+  <a href="https://github.com/sabbir-being/seylo-download-manager/releases/latest/download/SDM-Setup.exe"><b>Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://seylo.chat/sdm">seylo.chat/sdm</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sabbir-being/seylo-download-manager/releases">All versions</a>
+</p>
+
+---
+
+## What it does
+
+- **Faster downloads.** Each file is split into parts that download over several connections at once.
+- **Pause and resume.** Stop any time, close SDM or restart your PC, and continue where it stopped.
+- **Videos from popular sites.** Paste a video page link or use the button on the video, then pick the quality, from 1080p down to audio only (MP3).
+- **Browser extension.** Takes over downloads in Chrome, Edge, Brave, Opera and Vivaldi, adds "Download with SDM" to links, and puts a download button on videos.
+- **Queue and scheduler.** Run downloads at night, limit how many run at once, and set a speed limit.
+
+## Install
+
+1. Download **[SDM-Setup.exe](https://github.com/sabbir-being/seylo-download-manager/releases/latest/download/SDM-Setup.exe)** and run it. It installs for your Windows user only and does not need administrator rights.
+2. Windows may show **"Windows protected your PC"**, because SDM is new and not yet code-signed. Click **More info**, then **Run anyway**.
+3. Open SDM and click **Set up** on the "Connect your browser" banner. SDM walks you through adding its extension to your browser in about a minute.
+
+**Needs:** Windows 10 or 11, 64-bit.
+
+## Videos in HD and MP3
+
+Sites send HD video and its sound separately. SDM joins them with **ffmpeg**. If ffmpeg is on your PC, SDM finds it by itself; you can also point to it in **Settings > Video sites**. Without ffmpeg you still get the qualities that come with sound already (usually up to 360p on the biggest video site) and audio as M4A.
+
+## Updating
+
+Run the newest installer over the old one. Your downloads and settings stay. If SDM then says the browser extension needs a reload, open your browser's extensions page and click the reload arrow on **SDM Integration**.
+
+## Check your download
+
+Each release lists the SHA-256 of `SDM-Setup.exe` in `SHA256SUMS.txt`. In PowerShell:
+
+```powershell
+Get-FileHash .\SDM-Setup.exe -Algorithm SHA256
+```
+
+## Notes
+
+- SDM downloads only what you ask it to. Downloads offered by the browser always show a confirmation window first.
+- Protected streaming services (paid movie and music services with copy protection) are not supported.
+- Download only what you have the right to. Many sites' terms limit downloading.
+- SDM is not affiliated with any of the sites or browsers mentioned.
+
+Made by [Seylo](https://seylo.chat).
