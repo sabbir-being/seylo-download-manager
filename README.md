@@ -38,7 +38,11 @@ Everything SDM needs comes in the installer, including the tools for HD video an
 
 ## Updating
 
-Run the newest installer over the old one. Your downloads and settings stay. If SDM then says the browser extension needs a reload, open your browser's extensions page and click the reload arrow on **SDM Integration**.
+SDM updates itself. When a new version is out, it shows **"SDM x.y is ready"** with what is new; click **Update now** and it installs and restarts in a moment. Your downloads and settings stay. Every update is signed by Seylo, and SDM refuses anything else.
+
+If SDM then says the browser extension needs a reload, open your browser's extensions page and click the reload arrow on **SDM Integration**.
+
+Using version 0.2.x? It cannot update itself yet: install the newest version once from the link above.
 
 ## Check your download
 
