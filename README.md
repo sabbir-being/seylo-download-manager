@@ -5,11 +5,13 @@
 <h1 align="center">SDM, Seylo Download Manager</h1>
 
 <p align="center">
-  Fast, resumable downloads for Windows, with a browser extension that sends your downloads and videos straight to SDM.
+  Fast, resumable downloads for Windows and Android, with a browser extension that sends your downloads and videos straight to SDM.
 </p>
 
 <p align="center">
   <a href="https://github.com/sabbir-being/seylo-download-manager/releases/latest/download/SDM-Setup.exe"><b>Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.0/SDM-0.1.0.apk"><b>Download for Android</b></a>
   &nbsp;·&nbsp;
   <a href="https://seylo.chat/sdm">seylo.chat/sdm</a>
   &nbsp;·&nbsp;
@@ -35,6 +37,16 @@
 **Needs:** Windows 10 or 11, 64-bit.
 
 Everything SDM needs comes in the installer, including the tools for HD video and MP3, so it works straight away. SDM also starts with Windows and waits in the tray, so the browser can always hand downloads to it (you can turn this off in Settings).
+
+## Android
+
+1. On your phone, download **[SDM-0.1.0.apk](https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.0/SDM-0.1.0.apk)** and open it.
+2. Android asks to allow **Install unknown apps** for your browser the first time. Allow it, go back, and tap **Install**.
+3. To download, tap **Share** in YouTube, Facebook, Chrome or any app and pick **SDM**. Or open SDM and tap **Add link**.
+
+Files are saved in **Downloads/SDM**. SDM checks for a new version each time you open it and shows an **Update** button.
+
+**Needs:** Android 8 or newer, 64-bit (almost every phone from the last several years).
 
 ## Updating
 
