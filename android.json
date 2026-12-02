@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.2.0",
-  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.2.0/SDM-0.2.0.apk",
-  "sha256": "a44a71e58ca510efd89f40a09baee6ce35a3a76ba7eb084b43d494c1310890f0",
-  "notes": "New: Library, music and video player, built-in browser, Later downloads, Wi-Fi only and speed limit, and a new tab bar."
+  "versionCode": 5,
+  "versionName": "0.2.1",
+  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.2.1/SDM-0.2.1.apk",
+  "sha256": "d79ebcfdf58fbeeb7838f24277d8b9fa776a74c39c353c97a41cfd4965f6b331",
+  "notes": "New video player: swipe for brightness, volume and seeking, double-tap to skip, zoom, lock, picture-in-picture, resume, subtitles, sleep timer and A-B loop."
 }
