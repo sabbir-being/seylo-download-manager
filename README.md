@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/sabbir-being/seylo-download-manager/releases/latest/download/SDM-Setup.exe"><b>Download for Windows</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.1/SDM-0.1.1.apk"><b>Download for Android</b></a>
+  <a href="https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.2/SDM-0.1.2.apk"><b>Download for Android</b></a>
   &nbsp;·&nbsp;
   <a href="https://seylo.chat/sdm">seylo.chat/sdm</a>
   &nbsp;·&nbsp;
@@ -40,7 +40,7 @@ Everything SDM needs comes in the installer, including the tools for HD video an
 
 ## Android
 
-1. On your phone, download **[SDM-0.1.1.apk](https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.1/SDM-0.1.1.apk)** and open it.
+1. On your phone, download **[SDM-0.1.2.apk](https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.2/SDM-0.1.2.apk)** and open it.
 2. Android asks to allow **Install unknown apps** for your browser the first time. Allow it, go back, and tap **Install**.
 3. To download, tap **Share** in YouTube, Facebook, Chrome or any app and pick **SDM**. Or open SDM and tap **Add link**.
 

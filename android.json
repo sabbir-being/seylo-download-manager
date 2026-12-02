@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.1/SDM-0.1.1.apk",
-  "sha256": "5f0373da223fff7a882b7e7053542e1d4d9102f78ae8dc79c422e6621782532d",
-  "notes": "Fixes YouTube downloads failing with HTTP Error 403. SDM now keeps its video engine up to date and retries once on its own."
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.2/SDM-0.1.2.apk",
+  "sha256": "443a19e15f4c423147fa3235815ca4b6bdc34b0f4a48e3792449fcba45d96360",
+  "notes": "Faster YouTube links: the video and its qualities show in about 4 to 6 seconds instead of 14. More reliable video engine updates."
 }
