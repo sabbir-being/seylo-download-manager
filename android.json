@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.0/SDM-0.1.0.apk",
-  "sha256": "2c18b20a711009761dec5d0eebe0f5ccb827d00be8446a1d1200da723bd667a0",
-  "notes": "First release: share to SDM, fast downloads, videos from YouTube, Facebook, Instagram, TikTok and more."
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.1/SDM-0.1.1.apk",
+  "sha256": "5f0373da223fff7a882b7e7053542e1d4d9102f78ae8dc79c422e6621782532d",
+  "notes": "Fixes YouTube downloads failing with HTTP Error 403. SDM now keeps its video engine up to date and retries once on its own."
 }
