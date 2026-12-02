@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.1.2",
-  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.1.2/SDM-0.1.2.apk",
-  "sha256": "443a19e15f4c423147fa3235815ca4b6bdc34b0f4a48e3792449fcba45d96360",
-  "notes": "Faster YouTube links: the video and its qualities show in about 4 to 6 seconds instead of 14. More reliable video engine updates."
+  "versionCode": 4,
+  "versionName": "0.2.0",
+  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.2.0/SDM-0.2.0.apk",
+  "sha256": "a44a71e58ca510efd89f40a09baee6ce35a3a76ba7eb084b43d494c1310890f0",
+  "notes": "New: Library, music and video player, built-in browser, Later downloads, Wi-Fi only and speed limit, and a new tab bar."
 }
