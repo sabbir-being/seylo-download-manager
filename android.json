@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.0",
-  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.3.0/SDM-0.3.0.apk",
-  "sha256": "628fd5ce29c653eb6eef6662f4f1fd961600bd6345fe4ac1b98aff200cd406ee",
-  "notes": "A new browser: bottom address bar, tabs, bookmarks and history, ad blocker, found media list, private tabs, desktop site and find in page."
+  "versionCode": 7,
+  "versionName": "0.3.1",
+  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.3.1/SDM-0.3.1.apk",
+  "sha256": "ad8272540e0e5c6b63d98ad22e694da75b2a288e27a2ad388b6c6e378d138429",
+  "notes": "Faster link lookups: the video shows in about a second and you can download right away while the quality list loads."
 }
