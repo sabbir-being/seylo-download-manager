@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3.1",
-  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.3.1/SDM-0.3.1.apk",
-  "sha256": "ad8272540e0e5c6b63d98ad22e694da75b2a288e27a2ad388b6c6e378d138429",
-  "notes": "Faster link lookups: the video shows in about a second and you can download right away while the quality list loads."
+  "versionCode": 8,
+  "versionName": "0.3.2",
+  "url": "https://github.com/sabbir-being/seylo-download-manager/releases/download/android-v0.3.2/SDM-0.3.2.apk",
+  "sha256": "061d69afe72613c90452e38ff70c7a76091a824f85ebdf47b1a6e531a7de3f82",
+  "notes": "SDM now sends anonymous usage counts once a day (a random install number, the app version and how many downloads finished). It never sends what you download."
 }
